@@ -1,12 +1,10 @@
 # Classificazione dei documenti dell'Archivio Magnani
 
-Codice per la riproduzione del Project Work di Natural Language Processing dell'Università degli Studi di Firenze, dedicato ai documenti storici dell'Archivio Magnani, conservato presso il Museo della Carta di Pescia (collezione Europeana 1011).
-
-Il progetto confronta la classificazione basata sulle trascrizioni HTR (*Handwritten Text Recognition*) con quella multimodale, analizzando come regole discriminative espresse in linguaggio naturale, indotte a partire da un piccolo insieme di esempi etichettati, possano migliorare la classificazione senza fine-tuning. Viene inoltre studiato il trasferimento di queste regole tra modelli differenti.
+Il progetto confronta la classificazione basata sulle trascrizioni HTR (*Handwritten Text Recognition*) con quella multimodale, analizzando come regole discriminative espresse in linguaggio naturale, indotte a partire da un piccolo insieme di esempi etichettati, possano migliorare la classificazione. Viene inoltre studiato il trasferimento di queste regole tra modelli differenti.
 
 La repository conserva i prompt originali, gli esempi few-shot, gli identificativi dei campioni di valutazione e le sei librerie di regole. Non distribuisce scansioni, pesi dei modelli, predizioni storiche, relazioni o database.
 
-**Stato: versione in revisione.** Il motore unificato T0–T5 ricostruisce le 52 configurazioni registrate, comprese entrambe le configurazioni T5. Sono stati recuperati i prompt e i parametri HTR originali e il campione del pilot open-label. La campagna di classificazione Qwen3-VL è volutamente esclusa. Non sono ancora state eseguite nuove inferenze su GPU con il motore riorganizzato. Si vedano le [note sulla riproducibilità](docs/reproducibility.md).
+
 
 ## Esperimenti
 
@@ -29,7 +27,6 @@ Il T2 non utilizza un prompt neutro: le istruzioni originali contengono già cri
 | T0 (immagine) / T2 | 3.743 | 1.891 |
 | T3–T5 | 3.711 | 1.875 |
 
-Il sottoinsieme binario bilanciato originale di T1/T2 contiene 402 campioni; dopo le esclusioni per l'induzione ne rimangono 401. I sottoinsiemi fuori pilota di T3–T5 comprendono rispettivamente 3.639 e 1.838 scansioni. I confronti che includono T1 utilizzano il sottoinsieme comune con HTR valido, fuori pilota. Il dataset è fissato tramite hash SHA-256 esatti dei JPEG, non mediante similarità percettiva. Nel test set possono rimanere altre pagine della stessa unità archivistica.
 
 ## 1. Installazione
 
@@ -52,8 +49,6 @@ ollama pull qwen3.5:9b-q4_K_M
 ollama pull gpt-oss:20b
 ollama list
 ```
-
-Si tratta dei tag originali registrati, non di una garanzia della loro attuale disponibilità. I tag possono cambiare: il runner verifica il digest completo del modello e la versione di Ollama rispetto a `configs/experiments.json`, interrompendosi in caso di differenze. Avviare il server separatamente, se necessario (`OLLAMA_HOST=127.0.0.1:11435 ollama serve`). Non avviare un secondo server sulla stessa porta di una sessione IRIS già attiva.
 
 ## 2. Acquisizione e preparazione dei dati
 
@@ -212,7 +207,3 @@ rules/                      # Sei librerie originali
 tests/                     # Test di regressione offline
 docs/                      # Note dettagliate sulla riproducibilità
 ```
-
-## Citazione e diritti
-
-Il codice è destinato alla riproduzione del project work universitario. Prima della distribuzione definitiva, verificare i diritti e le attribuzioni applicabili all'archivio, ai metadati Europeana, alle trascrizioni few-shot incorporate, al codice di terze parti e ai checkpoint dei modelli. Non è ancora stata scelta una licenza per la repository. La repository non concede licenze sui dataset o sui modelli utilizzati.
