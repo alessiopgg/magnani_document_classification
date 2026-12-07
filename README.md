@@ -1,37 +1,39 @@
-# Magnani document classification
+# Classificazione dei documenti dell'Archivio Magnani
 
-Reproduction code for the NLP project on historical documents from the Magnani Archive, Museo della Carta di Pescia (Europeana collection 1011).
+Codice per la riproduzione del Project Work di Natural Language Processing dell'Università degli Studi di Firenze, dedicato ai documenti storici dell'Archivio Magnani, conservato presso il Museo della Carta di Pescia (collezione Europeana 1011).
 
-The experiments compare text-based and multimodal classification, and test whether natural-language rules induced from a small labelled set can improve classification without fine-tuning. The Italian prompts, original demonstrations, frozen evaluation IDs and six rule libraries are preserved. No scans, model weights, historical predictions, reports or databases are distributed in this repository.
+Il progetto confronta la classificazione basata sulle trascrizioni HTR (*Handwritten Text Recognition*) con quella multimodale, analizzando come regole discriminative espresse in linguaggio naturale, indotte a partire da un piccolo insieme di esempi etichettati, possano migliorare la classificazione senza fine-tuning. Viene inoltre studiato il trasferimento di queste regole tra modelli differenti.
 
-**Status: review candidate.** The unified T0–T5 engine reconstructs the 52 registered requests, including both T5 tasks. The original HTR prompts/options and open-label pilot sample have been recovered. The separate Qwen3-VL classification campaign is intentionally excluded from this version. No new GPU experiment has been run with this refactored engine yet. See [reproducibility notes](docs/reproducibility.md).
+La repository conserva i prompt originali, gli esempi few-shot, gli identificativi dei campioni di valutazione e le sei librerie di regole. Non distribuisce scansioni, pesi dei modelli, predizioni storiche, relazioni o database.
 
-## Experiments
+**Stato: versione in revisione.** Il motore unificato T0–T5 ricostruisce le 52 configurazioni registrate, comprese entrambe le configurazioni T5. Sono stati recuperati i prompt e i parametri HTR originali e il campione del pilot open-label. La campagna di classificazione Qwen3-VL è volutamente esclusa. Non sono ancora state eseguite nuove inferenze su GPU con il motore riorganizzato. Si vedano le [note sulla riproducibilità](docs/reproducibility.md).
 
-| Test | Target input | Examples | Additional rules |
+## Esperimenti
+
+| Test | Input da classificare | Esempi | Regole aggiuntive |
 | --- | --- | --- | --- |
-| T0 | Qwen HTR text or original JPEG | None | None |
-| T1 | Qwen HTR text | Text, transcribed by GPT | None |
-| T2 | Original JPEG | Images | None |
-| T3 | Original JPEG | Images | GPT-induced |
-| T4 | Original JPEG | Images | Self-induced (Gemma or Qwen) |
-| T5 | Original JPEG | Images | Qwen rules transferred to Gemma |
+| T0 | Testo HTR Qwen o JPEG originale | Nessuno | Nessuna |
+| T1 | Testo HTR Qwen | Testi trascritti da GPT | Nessuna |
+| T2 | JPEG originale | Immagini | Nessuna |
+| T3 | JPEG originale | Immagini | Indotte da GPT |
+| T4 | JPEG originale | Immagini | Autoindotte (Gemma o Qwen) |
+| T5 | JPEG originale | Immagini | Trasferite da Qwen a Gemma |
 
-T2 is not a neutral prompt: the original instructions already contain manually written criteria. The rule experiments add a library to this same system prompt. T1 and T2 also differ in their example modality. The four labels are `Fascicolo Cause`, `Fascicolo Immobili`, `Fattura`, `Lettera`; the binary task uses the last two. The fascicle labels describe archival membership, not necessarily the genre of the individual page.
+Il T2 non utilizza un prompt neutro: le istruzioni originali contengono già criteri definiti manualmente. Gli esperimenti con regole aggiungono una libreria allo stesso system prompt. T1 e T2 differiscono anche per la modalità degli esempi. Le quattro classi sono `Fascicolo Cause`, `Fascicolo Immobili`, `Fattura` e `Lettera`; il problema binario utilizza le ultime due. Le etichette dei fascicoli indicano l'appartenenza archivistica, non necessariamente il genere della singola pagina.
 
-### Dataset sizes
+### Dimensioni dei dataset
 
-| Test | Four classes | Two classes (extended) |
+| Test | Quattro classi | Due classi (esteso) |
 | --- | ---: | ---: |
-| T0 (text) / T1 | 3,708 | 1,881 |
-| T0 (image) / T2 | 3,743 | 1,891 |
-| T3–T5 | 3,711 | 1,875 |
+| T0 (testo) / T1 | 3.708 | 1.881 |
+| T0 (immagine) / T2 | 3.743 | 1.891 |
+| T3–T5 | 3.711 | 1.875 |
 
-The original balanced binary T1/T2 subset contains 402 samples. After the induction exclusions it contains 401. The T3–T5 outside-pilot subsets contain 3,639 and 1,838 scans, respectively. Comparisons including T1 use the common HTR-valid subset, outside the pilot. The dataset is frozen by exact JPEG SHA-256, not perceptual similarity. Other pages of the same archival unit can remain in the test set.
+Il sottoinsieme binario bilanciato originale di T1/T2 contiene 402 campioni; dopo le esclusioni per l'induzione ne rimangono 401. I sottoinsiemi fuori pilota di T3–T5 comprendono rispettivamente 3.639 e 1.838 scansioni. I confronti che includono T1 utilizzano il sottoinsieme comune con HTR valido, fuori pilota. Il dataset è fissato tramite hash SHA-256 esatti dei JPEG, non mediante similarità percettiva. Nel test set possono rimanere altre pagine della stessa unità archivistica.
 
-## 1. Setup
+## 1. Installazione
 
-Use Linux (or WSL), Python 3.10+ and an Ollama server on the same machine. The historical classification server was Ollama 0.40.6 on port 11435. Classification uses only the Python standard library. The auxiliary HTR benchmark preparation and induction scripts have a few additional dependencies:
+Utilizzare Linux (o WSL), Python 3.10+ e un server Ollama sulla stessa macchina. Il server impiegato nelle campagne originali di classificazione era Ollama 0.40.6 sulla porta 11435. La classificazione utilizza esclusivamente la libreria standard di Python; gli script ausiliari per i benchmark HTR e l'induzione richiedono alcune dipendenze aggiuntive.
 
 ```bash
 python -m venv .venv
@@ -40,7 +42,7 @@ pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-Install the checkpoints needed for the configurations you want to run, for example:
+Installare i modelli necessari alle configurazioni da eseguire, ad esempio:
 
 ```bash
 export OLLAMA_HOST=127.0.0.1:11435
@@ -51,33 +53,33 @@ ollama pull gpt-oss:20b
 ollama list
 ```
 
-These are the original recorded model tags, not a guarantee of current registry availability. Tags may change: the runner checks the actual full model digest and Ollama version against `configs/experiments.json`, and stops if they differ. Start the server separately if needed (`OLLAMA_HOST=127.0.0.1:11435 ollama serve`). Do not start a second server over an existing IRIS session.
+Si tratta dei tag originali registrati, non di una garanzia della loro attuale disponibilità. I tag possono cambiare: il runner verifica il digest completo del modello e la versione di Ollama rispetto a `configs/experiments.json`, interrompendosi in caso di differenze. Avviare il server separatamente, se necessario (`OLLAMA_HOST=127.0.0.1:11435 ollama serve`). Non avviare un secondo server sulla stessa porta di una sessione IRIS già attiva.
 
-## 2. Obtain and prepare data
+## 2. Acquisizione e preparazione dei dati
 
-Obtain the original JPEG files from the Magnani archive / Europeana (collection 1011), respecting the rights of the source records. The original XML dump URL used by the metadata parser is `https://download.europeana.eu/download/XML/1011.zip`. See the archival site at https://archiviomagnani.museodellacarta.org/.
+Acquisire i JPEG originali dall'Archivio Magnani / Europeana (collezione 1011), rispettando i diritti associati ai record di origine. L'indirizzo del dump XML originale utilizzato dal parser è `https://download.europeana.eu/download/XML/1011.zip`. Il sito dell'archivio è https://archiviomagnani.museodellacarta.org/.
 
-The original metadata parser is provided if you want to repeat the normalization step. It can read a local XML archive and scans:
+Il parser originale dei metadati permette di ripetere la normalizzazione delle etichette a partire da un archivio XML locale e dalle scansioni:
 
 ```bash
 python src/europeana.py --xml-zip /path/to/1011.zip \
   --images-dir /path/to/original-jpgs --out data/metadata --hash-duplicates
 ```
 
-The exact experimental dataset is already defined by the manifest. Resolve it by hash (the filenames may differ), without copying or resizing images:
+Il dataset sperimentale esatto è già definito nel manifest. Identificare i file tramite hash, anche se i nomi differiscono, senza copiare o ridimensionare le immagini:
 
 ```bash
 python src/prepare_dataset.py --images /path/to/original-jpgs \
   --output data/prepared --induction data/induction
 ```
 
-The command writes `manifest.csv` (3,763 unique canonical images), `targets.csv` (3,743 initially held-out targets) and the blind induction ZIP and separate labels. It does not recompute the historical manual example selection. All 20 originally reserved documents are reconstructed from the frozen selection, and all 52 induction/few-shot hashes are excluded from T3–T5.
+Il comando produce `manifest.csv` (3.763 immagini canoniche uniche), `targets.csv` (3.743 target inizialmente riservati alla valutazione) e lo ZIP anonimo per l'induzione, con le etichette separate. Non ripete la selezione manuale degli esempi: ricostruisce i 20 documenti originariamente riservati dalla selezione fissata. Tutti i 52 hash complessivi di induzione e few-shot sono esclusi da T3–T5.
 
-## 3. HTR
+## 3. Trascrizione automatica (HTR)
 
-The original generic HTR runner is `src/transcribe.py`. It supports CSV inputs, model tags, an explicit prompt, generation options and resumption. For T1 the original HTR text files are needed, named `<attachment_id>.txt`. The runner checks the normalized text hash (UTF-8, BOM stripped and outer whitespace stripped). If HTR is regenerated, new texts may differ. `--allow-regenerated-htr` permits an explicitly marked reproduction variant; use a separate results directory. It does not alter the historical target selection.
+Il runner HTR generico originale è `src/transcribe.py`. Supporta input CSV, tag dei modelli, prompt espliciti, parametri di generazione e ripresa delle esecuzioni. Per T1 sono necessari i file HTR originali, denominati `<attachment_id>.txt`. Il runner verifica l'hash del testo normalizzato (UTF-8, BOM e spazi esterni rimossi). Rigenerando l'HTR, i testi potrebbero differire. L'opzione `--allow-regenerated-htr` consente una variante di riproduzione esplicitamente contrassegnata, da salvare in una directory di risultati separata. Non modifica la selezione storica dei target.
 
-The recovered `qwen35_moe_en_v2` configuration uses the English page prompt (byte-verified), Qwen3.5 35B MoE, thinking OFF, context 8192, maximum output 4096, temperature 0 and seed 42. The full original corpus used the metadata dataset; for reproducing T1, the verified target manifest is sufficient:
+La configurazione recuperata `qwen35_moe_en_v2` utilizza il prompt inglese per pagine intere (verificato byte per byte), Qwen3.5 35B MoE, thinking OFF, contesto 8192, output massimo 4096, temperatura 0 e seed 42. Il corpus originale completo utilizzava il dataset dei metadati; per riprodurre T1 è sufficiente il manifest verificato dei target:
 
 ```bash
 python src/transcribe.py --input data/prepared/targets.csv \
@@ -88,9 +90,9 @@ python src/transcribe.py --input data/prepared/targets.csv \
   --no-think --resume
 ```
 
-The original corpus runner produced `transcripts/` inside its output directory. `configs/htr.json` records the nine recovered configurations, including the later recovery attempts and their distinct generation options. They are retained for provenance, not automatically combined: the exact per-document assignment of recovery outputs and full original transcript files have not been recovered. A fresh HTR run therefore cannot be assumed byte-identical to the historical T1 inputs. Pass `--allow-regenerated-htr` to classification only for a separately identified reproduction variant.
+Il runner originale produceva la cartella `transcripts/` nella directory di output. `configs/htr.json` documenta le nove configurazioni recuperate, inclusi i successivi tentativi di recupero con parametri distinti. Sono conservate per tracciabilità e non vengono combinate automaticamente: non sono stati recuperati l'assegnazione esatta degli output di recupero ai singoli documenti e tutti i file delle trascrizioni originali. Una nuova esecuzione HTR non garantisce quindi testi identici agli input storici di T1. Utilizzare `--allow-regenerated-htr` durante la classificazione soltanto per una variante identificata separatamente.
 
-### External line-level HTR evaluation (optional)
+### Valutazione HTR su benchmark esterni a livello di riga (opzionale)
 
 ```bash
 python src/prepare_htr_benchmarks.py --dataset all --output-dir data/benchmarks
@@ -104,11 +106,11 @@ python src/evaluate_htr.py --reference data/benchmarks/lam/references.csv \
   --output-dir results/htr/lam/evaluation
 ```
 
-Repeat with `leopardi` and the desired historical checkpoint. Use the official LAM basic test split and current Leopardi split. The line prompt and options are verified against the recovered Gemma smoke configuration; the full historical external-run manifests remain unavailable. No public benchmark files are bundled.
+Ripetere con `leopardi` e il checkpoint storico desiderato. Utilizzare lo split ufficiale LAM basic test e lo split corrente di Leopardi. Il prompt per le righe e i parametri sono stati verificati rispetto alla configurazione di smoke test Gemma recuperata; non sono disponibili tutti i manifest storici delle campagne esterne. I file dei benchmark pubblici non sono inclusi nella repository.
 
-### Open-label pilot (optional)
+### Pilot di classificazione aperta (opzionale)
 
-`configs/open_sample.csv` preserves the 100 original attachment IDs, order and text hashes, without personal filesystem paths. With the original HTR texts available:
+`configs/open_sample.csv` conserva i 100 identificativi originali, il loro ordine e gli hash dei testi, senza percorsi personali. Con le trascrizioni HTR originali disponibili:
 
 ```bash
 python src/open_text.py run --sample configs/open_sample.csv \
@@ -121,96 +123,96 @@ python src/open_image.py --image-dir /path/to/original-jpgs \
   --ids-file configs/open_sample.csv --out-dir results/open_image
 ```
 
-The text script checks the historical text hashes, and the original open-label prompt is included. The image runner uses its original embedded prompt and image preprocessing; the exact original image-run options were not recovered. The open-label pilot includes duplicate attachment images and is separate from the closed-class benchmark. For the entire open-label sample, obtain the full corpus HTR, not only the deduplicated T1 target set. The optional `sample` subcommand creates a new sample and is not needed to reproduce the frozen pilot.
+Lo script testuale verifica gli hash storici e utilizza il prompt open-label originale. Il runner visivo conserva il prompt incorporato e il preprocessing originale delle immagini; i parametri esatti della campagna visiva non sono stati recuperati. Il pilot open-label contiene scansioni duplicate ed è distinto dal benchmark a classi chiuse. Per riprodurre l'intero campione aperto occorre l'HTR del corpus completo, non soltanto il sottoinsieme deduplicato di T1. Il sottocomando opzionale `sample` genera un nuovo campione e non è necessario per riprodurre quello fissato.
 
-## 4. Run classification
+## 4. Esecuzione degli esperimenti di classificazione
 
 ```bash
 python src/classify.py --list
 ```
 
-Each named experiment fixes the checkpoint, generation parameters, task, input mode and rule source. Examples on IRIS:
+Ogni configurazione identifica il checkpoint, i parametri di generazione, il problema, la modalità di input e la fonte delle regole. Esempi su IRIS:
 
 ```bash
-# T0: zero-shot visual baseline, four classes
+# T0: baseline visiva zero-shot, quattro classi
 python src/classify.py --experiment 4classi_t0_t2_gemma4_off \
   --images ~/project_pescia/data/pescia/images
 
-# T1: text-based, four classes
+# T1: classificazione testuale, quattro classi
 python src/classify.py --experiment 4classi_t1_gemma4_off \
   --htr-dir ~/project_pescia/pipeline/runs/pescia/qwen35_moe_en_v2/transcripts
 
-# T2: visual few-shot, four classes
+# T2: few-shot visivo, quattro classi
 python src/classify.py --experiment 4classi_t2_gemma4_off \
   --images ~/project_pescia/data/pescia/images
 
-# T3: GPT rules, four classes
+# T3: regole GPT, quattro classi
 python src/classify.py --experiment 4classi_t3_gemma4_off \
   --images ~/project_pescia/data/pescia/images
 
-# T4: Qwen using its own rules, binary task
+# T4: Qwen con le proprie regole, problema binario
 python src/classify.py --experiment 2classi_t4_qwen35_on \
   --images ~/project_pescia/data/pescia/images
 
-# T5: Qwen -> Gemma, binary task
+# T5: trasferimento Qwen -> Gemma, problema binario
 python src/classify.py --experiment 2classi_t5_gemma4_off_regole_qwen35 \
   --images ~/project_pescia/data/pescia/images
 ```
 
-For T0, text keys contain `_t0_t1_` and image keys `_t0_t2_`; supply both input directories when running all T0 configurations for a task. For all configurations of one test/task use `--test T3 --classes 4` (with the appropriate input arguments). Add `--check` for an input/server precheck without inference. Add `--limit 2 --output results/smoke` for a small diagnostic run; do not treat it as a benchmark. `--scope balanced` runs only the frozen binary subset, `--scope outside-pilot` excludes the pilot, and the default `--scope full` runs the full extended set. Use `--url` for a different local port.
+Per T0 le chiavi testuali contengono `_t0_t1_` e quelle visive `_t0_t2_`: fornire entrambe le directory di input quando si eseguono tutte le configurazioni T0 di un problema. Per tutte le configurazioni di un test utilizzare, ad esempio, `--test T3 --classes 4` con gli input appropriati. L'opzione `--check` verifica gli input e il server senza inferenze. `--limit 2 --output results/smoke` consente un piccolo test diagnostico, da non considerare un benchmark. `--scope balanced` esegue soltanto il sottoinsieme binario fissato; `--scope outside-pilot` esclude il pilot; `--scope full` (predefinito) esegue il dataset esteso completo. Usare `--url` per una porta locale differente.
 
-Predictions are committed to SQLite one by one and exported to CSV. Repeating an identical command resumes the same run. A changed input, request, code version or model cannot silently share a checkpoint. For long runs on IRIS use a separate `tmux` session. The refactored runner has the same request construction and historical response-validation policies, but does not repeat the original smoke schedule or transient retry schedule; transport errors stop and allow resumption. It directly runs the extended binary dataset rather than replaying the historical two-stage balanced/extension schedule. Execution order, caches and timings can therefore differ.
+Le predizioni vengono salvate individualmente in SQLite ed esportate in CSV. Ripetendo lo stesso comando si riprende la campagna. Modifiche a input, richiesta, versione del codice o modello non possono condividere silenziosamente lo stesso checkpoint. Per esecuzioni lunghe su IRIS utilizzare una sessione `tmux` separata. Il runner riorganizzato conserva la costruzione delle richieste e i criteri storici di validazione delle risposte, ma non replica la sequenza originale dei test preliminari e dei tentativi di recupero; gli errori di trasporto interrompono la campagna consentendone la ripresa. Esegue direttamente il dataset binario esteso, senza ripetere la sequenza storica bilanciato/estensione. Ordine di esecuzione, cache e tempi possono quindi differire.
 
-## 5. Generate rules (optional)
+## 5. Induzione delle regole (opzionale)
 
-The six rule libraries in `rules/` are the original fixed inputs for the reported experiments. They are used directly by the classification runner. No induction is needed to reproduce those inference conditions.
+Le sei librerie in `rules/` sono gli input originali fissati per gli esperimenti riportati. Il classificatore le utilizza direttamente: non è necessario rigenerarle per riprodurre le condizioni di inferenza.
 
-To repeat the local induction procedure, first export `data/induction` in step 2, then:
+Per ripetere la procedura di induzione locale, esportare prima `data/induction` come indicato nella sezione 2, poi eseguire:
 
 ```bash
 python src/induce_rules.py --export data/induction --output results/induction --verifica
 python src/induce_rules.py --export data/induction --output results/induction
 ```
 
-This retains the historical six-stage request logic including the explicit Qwen JSON schema. The original induction precheck expects both recorded checkpoints installed. It analyses 40 blind images, reveals labels only after the observations, induces rules separately for the binary and four-class tasks, checks hypotheses against each relevant image, refines, verifies again and synthesizes. It writes observations, intermediate audits and new libraries to the specified output directory. New libraries may differ from the fixed originals. The repository deliberately does not overwrite the fixed rule files or silently use regenerated rules; evaluating new rules requires a new registered configuration and payload fingerprint.
+Lo script conserva la logica storica a sei fasi, incluso lo schema JSON esplicito per Qwen. Il controllo preliminare richiede entrambi i checkpoint registrati. La procedura analizza 40 immagini senza etichette, rivela le classi soltanto dopo le osservazioni, induce regole separatamente per il problema binario e multiclasse, verifica le ipotesi sulle immagini pertinenti, le raffina, le verifica nuovamente e sintetizza le librerie finali. Le osservazioni, gli audit intermedi e le nuove librerie sono salvati nella directory di output indicata. Le regole rigenerate possono differire dalle originali. Lo script non sovrascrive le librerie fissate né le sostituisce automaticamente: per valutare nuove regole occorre una nuova configurazione registrata con la relativa impronta della richiesta.
 
-For GPT induction, follow `prompts/induction_gpt/PROMPT_01_WORK_ANALISI_CIECA.md` with only the blind ZIP. Then use `PROMPT_02_WORK_INDUZIONE_REGOLE.md` and the separate label CSV, retaining the observations. GPT's original exact backend version/effort was not recorded. Do not send the classification evaluation set to the teacher.
+Per l'induzione GPT, seguire `prompts/induction_gpt/PROMPT_01_WORK_ANALISI_CIECA.md` fornendo soltanto lo ZIP anonimo. Successivamente utilizzare `PROMPT_02_WORK_INDUZIONE_REGOLE.md` e il CSV separato delle etichette, conservando le osservazioni precedenti. La versione esatta del backend GPT e il livello di ragionamento originali non sono stati registrati. Non fornire al modello che induce le regole il dataset di valutazione della classificazione.
 
-## 6. Evaluate
+## 6. Valutazione dei risultati
 
 ```bash
-# One run, outside the original pilot
+# Singola campagna, fuori dal pilot originale
 python src/evaluate.py results/2classi_t5_gemma4_off_regole_qwen35/full
 
-# Paired comparison with T4 on exactly the common IDs
+# Confronto appaiato con T4 sugli stessi identificativi comuni
 python src/evaluate.py results/2classi_t5_gemma4_off_regole_qwen35/full \
   --compare results/2classi_t4_gemma4_off/full \
   --scope outside-pilot --output results/t5_binary_comparison.json
 ```
 
-The evaluation reports accuracy, macro-F1, balanced accuracy, per-class precision/recall/F1 and confusion counts. Failed generations count as incorrect. An incomplete run is flagged, not treated as final. Paired comparisons require completed predictions on a nonempty common subset and use the exact McNemar test. Use `--scope common-htr` for a comparison involving T1, and `--scope balanced` for the binary control. Correct for multiple tests when reporting a family of comparisons; the included p-values are unadjusted, exploratory and assume independent scans. The same archival unit may contribute multiple scans.
+Lo script calcola accuracy, macro-F1, balanced accuracy, precision, recall e F1 per classe, oltre alle matrici di confusione. Le generazioni fallite sono conteggiate come errori. Una campagna incompleta viene segnalata e non trattata come definitiva. I confronti appaiati richiedono predizioni complete su un sottoinsieme comune non vuoto e utilizzano il test esatto di McNemar. Usare `--scope common-htr` per confronti che includono T1 e `--scope balanced` per il controllo binario. Applicare una correzione per confronti multipli quando si riporta una famiglia di test: i p-value prodotti sono esplorativi, non corretti e assumono l'indipendenza delle scansioni. La stessa unità archivistica può contribuire con più scansioni.
 
-## Repository map
+## Struttura della repository
 
 ```text
 src/
-  common.py                 # frozen inputs, SHA-256 and API helpers
-  prepare_dataset.py        # resolve original scans and blind induction export
-  classify.py               # one engine for T0–T5
-  induce_rules.py           # historical local induction logic, portable paths
-  evaluate.py               # classification evaluation
-  europeana.py              # original XML metadata parser
-  transcribe.py             # original HTR engine
-  prepare_htr_benchmarks.py # LAM / Leopardi extraction
-  evaluate_htr.py            # CER, WER, word-level F1
-  open_text.py / open_image.py # original exploratory pilots
-configs/                    # frozen manifests, selection, model digests
-prompts/                    # original classification and induction texts
-rules/                      # six original libraries
-tests/                     # offline regression tests
-docs/                      # detailed reproduction notes
+  common.py                 # Input fissati, SHA-256 e funzioni API
+  prepare_dataset.py        # Identificazione scansioni ed export anonimo
+  classify.py               # Motore unico T0–T5
+  induce_rules.py           # Induzione locale con percorsi configurabili
+  evaluate.py               # Valutazione della classificazione
+  europeana.py              # Parser originale dei metadati XML
+  transcribe.py             # Motore HTR originale
+  prepare_htr_benchmarks.py  # Estrazione LAM e Leopardi
+  evaluate_htr.py            # CER, WER e Word F1
+  open_text.py / open_image.py # Pilot esplorativi originali
+configs/                    # Manifest, selezioni e digest dei modelli
+prompts/                    # Prompt originali di classificazione e induzione
+rules/                      # Sei librerie originali
+tests/                     # Test di regressione offline
+docs/                      # Note dettagliate sulla riproducibilità
 ```
 
-## Citation and rights
+## Citazione e diritti
 
-This is a review candidate for the university project. Before making it public, confirm the applicable rights and attribution for the archive, Europeana metadata, embedded few-shot transcriptions, third-party code and model checkpoints. No license for the repository has been chosen yet. Do not imply that dataset or model licenses are granted by this repository.
+Il codice è destinato alla riproduzione del project work universitario. Prima della distribuzione definitiva, verificare i diritti e le attribuzioni applicabili all'archivio, ai metadati Europeana, alle trascrizioni few-shot incorporate, al codice di terze parti e ai checkpoint dei modelli. Non è ancora stata scelta una licenza per la repository. La repository non concede licenze sui dataset o sui modelli utilizzati.
