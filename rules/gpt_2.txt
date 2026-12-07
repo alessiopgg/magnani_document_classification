@@ -1,0 +1,9 @@
+Individua che cosa fa la pagina. Usa intestazioni, rientri e filetti per separare le unità e leggi come prosegue ciascuna dopo il nome o la data.
+
+Favorisci Fattura quando il testo rende conto di una fornitura attraverso partite: identifica la merce o lavorazione, ne specifica quantità o misura e le associa un prezzo o un importo. Segui una voce fino al suo valore. Sconti, riporti, conversioni e totali rafforzano la lettura se modificano quelle partite. Anche una voce breve può essere riconoscibile per il legame fra bene e corrispettivo.
+
+Favorisci Lettera quando uno scrivente si rivolge a qualcuno per chiedere, rispondere, annunciare una spedizione, discutere condizioni o sollecitare un pagamento. Cerca l’azione e chi dovrebbe compierla. Vocativo e congedo aiutano dove sono visibili. La copia in un registro può contenere più messaggi o iniziare a metà discorso.
+
+In una pagina mista, verifica se un conto documenta quanto il mittente comunica, se chiude una partita precedente o se costituisce il contenuto principale. Uno specchietto chiamato fattura può appartenere a una lettera. Una richiesta di esaminare un saldo resta uno scambio anche quando la cifra è isolata e sottolineata. Se le sezioni sono autonome, valuta quale funzione è più chiaramente sviluppata senza sommare automaticamente i loro importi.
+
+Filetti, nomi, date, cifre allineate e termini commerciali ricorrono in entrambe le forme. Se si vede soltanto un pannello di recapito, destinatario e luogo disposti in rapporto alle pieghe offrono un indizio debole per Lettera. Nelle parti coperte o illeggibili lascia aperto ciò che non puoi verificare.

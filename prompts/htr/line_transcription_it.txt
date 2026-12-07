@@ -1,0 +1,4 @@
+Trascrivi fedelmente questa singola riga manoscritta in italiano storico.
+Mantieni le grafie originali, le abbreviazioni e la punteggiatura visibile.
+Non modernizzare, interpretare o inventare parole.
+Restituisci esclusivamente il testo della riga.

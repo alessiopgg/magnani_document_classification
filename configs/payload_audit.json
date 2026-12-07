@@ -1,0 +1,314 @@
+[
+  {
+    "key": "4classi_t1_gemma4_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "1aa50873332c1e8f61852c53a13f879a0b8815af66da2debee0600f933298f40",
+    "payload_sha": "034ad6f93ce12e7ed93676eabeb0b218bd1446970b4dc3f6c169482c13003389"
+  },
+  {
+    "key": "4classi_t1_qwen35_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "1aa50873332c1e8f61852c53a13f879a0b8815af66da2debee0600f933298f40",
+    "payload_sha": "d4fd053be8712adbf98b0b918ec36724ec607f614dc20272fbcb6160303469bc"
+  },
+  {
+    "key": "4classi_t2_gemma4_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "2c86ef1b05184d9641defa00014e6f67d37fd04ea8ed8d714f3053faff093936",
+    "payload_sha": "a73da578b80cf6a3b2f75630df63824ed36c65b1073872a76e6c5a5ff8035366"
+  },
+  {
+    "key": "4classi_t2_qwen35_on",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "2c86ef1b05184d9641defa00014e6f67d37fd04ea8ed8d714f3053faff093936",
+    "payload_sha": "7a7362fa20c29906d3b6b28f8c536f3055c594359f00f2eec0555263fd740937"
+  },
+  {
+    "key": "2classi_t1_gemma4_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "ebe0885aaab26b217987b49a073e5e881ed289daba10490b949f11eb2eb7ef9c",
+    "payload_sha": "612a24c10915a1c1d4f59279b272aba1b642964e4fa37a3aa3ac7a6ad3c4f1d7"
+  },
+  {
+    "key": "2classi_t1_qwen35_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "ebe0885aaab26b217987b49a073e5e881ed289daba10490b949f11eb2eb7ef9c",
+    "payload_sha": "8501adbaf320537256ffc5c3453b7e159752327484eb30b6fe0bd34e9be58d03"
+  },
+  {
+    "key": "2classi_t2_gemma4_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "dceb9ee5174e19021ca2015d40d5063008076c7452c81e50a0b8680ec863eba4",
+    "payload_sha": "de37b84ab750031a4653228d1e9047ce558e536f43028b52ea6c6ee323774668"
+  },
+  {
+    "key": "2classi_t2_qwen35_on",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "dceb9ee5174e19021ca2015d40d5063008076c7452c81e50a0b8680ec863eba4",
+    "payload_sha": "14248e49463d1881a66ae374cbcb6cb004b008bbd060ee17e58d923d7e562aec"
+  },
+  {
+    "key": "4classi_t2_gemma4_on",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "2c86ef1b05184d9641defa00014e6f67d37fd04ea8ed8d714f3053faff093936",
+    "payload_sha": "57e84503084a40cdd1578eb2ba3f55dd211b561c126f8446d8f3c7a6d6b83116"
+  },
+  {
+    "key": "4classi_t2_qwen35_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "2c86ef1b05184d9641defa00014e6f67d37fd04ea8ed8d714f3053faff093936",
+    "payload_sha": "4fedc2ab6ed5a2cecf270fca2167cee0f8e90ef9bc472722900e677ab66b27a6"
+  },
+  {
+    "key": "4classi_t1_gptoss20b_low",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "1aa50873332c1e8f61852c53a13f879a0b8815af66da2debee0600f933298f40",
+    "payload_sha": "5a30170efc4d31b8566dc7ff593964e49080b96fc6fad6d679ecc2b9164e512a"
+  },
+  {
+    "key": "4classi_t2_qwen9_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "2c86ef1b05184d9641defa00014e6f67d37fd04ea8ed8d714f3053faff093936",
+    "payload_sha": "2bf0e3668ff0430cc8c63b23f731d70ee15e77b529216f2ded8ac296b8e1bd95"
+  },
+  {
+    "key": "2classi_t2_gemma4_on",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "dceb9ee5174e19021ca2015d40d5063008076c7452c81e50a0b8680ec863eba4",
+    "payload_sha": "8f92896c5455fc88353fc4e257b1163a798eb3a95b69385c29663a76debfd1c3"
+  },
+  {
+    "key": "2classi_t2_qwen35_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "dceb9ee5174e19021ca2015d40d5063008076c7452c81e50a0b8680ec863eba4",
+    "payload_sha": "4b8e9b058528376a85dc01aa2bd68ba5dd88fad4cf4254981ceb8cd85845b390"
+  },
+  {
+    "key": "2classi_t1_gptoss20b_low",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "ebe0885aaab26b217987b49a073e5e881ed289daba10490b949f11eb2eb7ef9c",
+    "payload_sha": "d985737b096421f906bd93665a3166c83e29f550c7d7beafaeaabf2b622a9759"
+  },
+  {
+    "key": "2classi_t2_qwen9_off",
+    "source": "hash-verified original T1/T2 request builder, mocked HTTP",
+    "system_sha": "dceb9ee5174e19021ca2015d40d5063008076c7452c81e50a0b8680ec863eba4",
+    "payload_sha": "0fbc3898b471f70c6ae6aafb75b82ae70fc6970fa7540c7a476c697ed0e0af84"
+  },
+  {
+    "key": "4classi_t3_gemma4_off",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "0702b2c170c39558b096eb01a0a053337133b738cb2f84b43f3fc7b7d9d6c7e1",
+    "payload_sha": "a54a3030227fc286fd7ac0b2a77204e0ac80f9abcacbe0bffc3dacafa31b6b8d"
+  },
+  {
+    "key": "4classi_t3_qwen35_on",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "0702b2c170c39558b096eb01a0a053337133b738cb2f84b43f3fc7b7d9d6c7e1",
+    "payload_sha": "b2b5c001ccc1c3b78cf05076e612698b3ddfe531b5ab5dd73773841a0b5fe8ba"
+  },
+  {
+    "key": "4classi_t3_gemma4_on",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "0702b2c170c39558b096eb01a0a053337133b738cb2f84b43f3fc7b7d9d6c7e1",
+    "payload_sha": "9e258fb2546b9d16ffa19dfefb0effa4cb9912044915c6cc543b6ab0b0b303ce"
+  },
+  {
+    "key": "4classi_t3_qwen35_off",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "0702b2c170c39558b096eb01a0a053337133b738cb2f84b43f3fc7b7d9d6c7e1",
+    "payload_sha": "eb90a3fb014a913b66197c248d536bdccd33c351478e89433851d7316f5b071b"
+  },
+  {
+    "key": "4classi_t3_qwen9_off",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "0702b2c170c39558b096eb01a0a053337133b738cb2f84b43f3fc7b7d9d6c7e1",
+    "payload_sha": "5aec34dbec62b60dfa7fffaf9414071803471d8c55146e81ed72726df1777995"
+  },
+  {
+    "key": "2classi_t3_gemma4_off",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "28ac0f0713207919da13ff5946ae0c98a6c798f9d01fe893d0050a12a3333853",
+    "payload_sha": "8547261c4ff8cd3b3269cc767ed9e80fc3f68296c7c9776dc483ea64d1c786bd"
+  },
+  {
+    "key": "2classi_t3_qwen35_on",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "28ac0f0713207919da13ff5946ae0c98a6c798f9d01fe893d0050a12a3333853",
+    "payload_sha": "279445b312e1c587ae574b8afabb87fd31efc36a7726c935f3afcffb26ea0ae8"
+  },
+  {
+    "key": "2classi_t3_gemma4_on",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "28ac0f0713207919da13ff5946ae0c98a6c798f9d01fe893d0050a12a3333853",
+    "payload_sha": "d06fe3de5ad9735b40eb019e06131beefd6340dfafd347f4a697595e15b0b043"
+  },
+  {
+    "key": "2classi_t3_qwen35_off",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "28ac0f0713207919da13ff5946ae0c98a6c798f9d01fe893d0050a12a3333853",
+    "payload_sha": "9d992fdb7a97a018acf51eaff9331110316f847bf36599f5620f7eb76f779566"
+  },
+  {
+    "key": "2classi_t3_qwen9_off",
+    "source": "Pescia_risultati_T3.zip",
+    "system_sha": "28ac0f0713207919da13ff5946ae0c98a6c798f9d01fe893d0050a12a3333853",
+    "payload_sha": "32e0dda4cea71933998c654057b8eeb089d46338be6686fc32ae12b8cc424d84"
+  },
+  {
+    "key": "4classi_t4_gemma4_off",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "b302c0c940ea69a59ca284d3b1d66f7763babdae511e3c3c027d04e21d8c3c9d",
+    "payload_sha": "fb05f456774d6ca63f2b0cd6c3b282b3d1b246b003cd45936c9f440ae2a97e95"
+  },
+  {
+    "key": "4classi_t4_qwen35_on",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "7e0ba699ba2bc25bb97bfd86cd420e450093ba3eb533d9d86dd7669202a0040f",
+    "payload_sha": "be3ffded458d40bcbe788509a4907c6574c59cbabcb9fd2c9083567c678a6dd7"
+  },
+  {
+    "key": "4classi_t4_gemma4_on",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "b302c0c940ea69a59ca284d3b1d66f7763babdae511e3c3c027d04e21d8c3c9d",
+    "payload_sha": "1eea9d0dd0a8d51cf321713b8a64e6c9ca845a8f79971063b8aeee449fa46646"
+  },
+  {
+    "key": "4classi_t4_qwen35_off",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "7e0ba699ba2bc25bb97bfd86cd420e450093ba3eb533d9d86dd7669202a0040f",
+    "payload_sha": "d461a099bb4da35174417f10442822add4e1f3291c958f1a95b98dce830c4d51"
+  },
+  {
+    "key": "2classi_t4_gemma4_off",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "f4ad591f84e128d709d3e5c636e02257177f02b9ad4bd59207e25ef87a49a336",
+    "payload_sha": "0331ce61264c52eb3ebf48e9aa1a111d96e54378c1bac54b35afac23b71e9dd7"
+  },
+  {
+    "key": "2classi_t4_qwen35_on",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "2644bfec39c8504fbc8a620679f52b5d69e58fb6955c6d42de60310f3f84e71c",
+    "payload_sha": "169ba469849c0f61fbca6ae0e823f12b8072b26f62d0c572874163c8cd9b076c"
+  },
+  {
+    "key": "2classi_t4_gemma4_on",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "f4ad591f84e128d709d3e5c636e02257177f02b9ad4bd59207e25ef87a49a336",
+    "payload_sha": "6c0f2597a695b07dadc2142a87162ee21ed0ac522494da4f46ba192ff3b9ba8f"
+  },
+  {
+    "key": "2classi_t4_qwen35_off",
+    "source": "Pescia_risultati_T4.zip",
+    "system_sha": "2644bfec39c8504fbc8a620679f52b5d69e58fb6955c6d42de60310f3f84e71c",
+    "payload_sha": "00b3b486d4294e46448f5ce9480c8b262ec26ed30ead460fc60f15521e38550f"
+  },
+  {
+    "key": "4classi_t5_gemma4_off_regole_qwen35",
+    "source": "Pescia_risultati_T5.zip",
+    "system_sha": "7e0ba699ba2bc25bb97bfd86cd420e450093ba3eb533d9d86dd7669202a0040f",
+    "payload_sha": "4d0febfd33cca8f352fdc224f15663410fcc87b80072936e6e600ad96d8c10a1"
+  },
+  {
+    "key": "2classi_t5_gemma4_off_regole_qwen35",
+    "source": "Pescia_risultati_T5_binario.zip",
+    "system_sha": "2644bfec39c8504fbc8a620679f52b5d69e58fb6955c6d42de60310f3f84e71c",
+    "payload_sha": "d667dd1257a40f5e7df9c803e5afc5e2df45df96bd87030daeda50f8c6b952a9"
+  },
+  {
+    "key": "4classi_t0_t1_gemma4_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "5c9a3d98062df1f7514331c75cab467b690fd5af0f4c982412dea3e88f1dc4d4",
+    "payload_sha": "1209b6c97fffac02fa1efcd611fdbf5e3cfd1a09d697d5d9673122c8a1cb4079"
+  },
+  {
+    "key": "4classi_t0_t1_qwen35_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "5c9a3d98062df1f7514331c75cab467b690fd5af0f4c982412dea3e88f1dc4d4",
+    "payload_sha": "f337edc49b30f5db95a71a268f33fbd5577cbfed82afe97cf47126e0796577b6"
+  },
+  {
+    "key": "4classi_t0_t2_gemma4_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "112b91c616389fe7e163633fb5afe6e6f05a4477ce3d7e915e0dccd132e7a6cd",
+    "payload_sha": "c8bb66380bc169b86d62919aca377345bdf59dc4225a39c3c6f2dffe448b464e"
+  },
+  {
+    "key": "4classi_t0_t2_qwen35_on",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "112b91c616389fe7e163633fb5afe6e6f05a4477ce3d7e915e0dccd132e7a6cd",
+    "payload_sha": "9a2fe87c5966e43b5acbb347a7c4e96c734a491adc817011615a608d809877b5"
+  },
+  {
+    "key": "2classi_t0_t1_gemma4_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "55405de15608c0fa6d948229952b911d931d4a200c40c0fbbc6c3e63ed407002",
+    "payload_sha": "41b9f64c917ef2a87eb106eda8536af2796ef2cce0071905fb9c14d1e4a34edf"
+  },
+  {
+    "key": "2classi_t0_t1_qwen35_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "55405de15608c0fa6d948229952b911d931d4a200c40c0fbbc6c3e63ed407002",
+    "payload_sha": "d3593f9d392eaf43591f7069b636e3efe15e731c5fe58d4469e3528ed6f41e25"
+  },
+  {
+    "key": "2classi_t0_t2_gemma4_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "cbb96bfd0e8334c782582d487e945981abaee44514aee88775506d3c486109b9",
+    "payload_sha": "4a832577da9ebf57f170261b8e376f3a82b2cab493c4e174e7fcae2e599f81a6"
+  },
+  {
+    "key": "2classi_t0_t2_qwen35_on",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "cbb96bfd0e8334c782582d487e945981abaee44514aee88775506d3c486109b9",
+    "payload_sha": "4f29bfa778fa4ea45520e65fed410a916a1d7af791ccce83a437a6f46c2b0087"
+  },
+  {
+    "key": "4classi_t0_t2_gemma4_on",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "112b91c616389fe7e163633fb5afe6e6f05a4477ce3d7e915e0dccd132e7a6cd",
+    "payload_sha": "e786320a8ec8cf90f70f254f2bd67036c6e7279f67c5a3b753870a28097b64c8"
+  },
+  {
+    "key": "4classi_t0_t2_qwen35_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "112b91c616389fe7e163633fb5afe6e6f05a4477ce3d7e915e0dccd132e7a6cd",
+    "payload_sha": "beff66c0effd35e50e04445b7043570e404908236cd89b5f5e17719272ddd135"
+  },
+  {
+    "key": "4classi_t0_t1_gptoss20b_low",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "5c9a3d98062df1f7514331c75cab467b690fd5af0f4c982412dea3e88f1dc4d4",
+    "payload_sha": "144605caaf29efeb958e7b908d8abf83a544c5c885abb04a4b145e4dd835f38c"
+  },
+  {
+    "key": "4classi_t0_t2_qwen9_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "112b91c616389fe7e163633fb5afe6e6f05a4477ce3d7e915e0dccd132e7a6cd",
+    "payload_sha": "bc0c425a022a03b85a33ad9792d682079c7211f8c4cfdf0a44d67710f8c37a84"
+  },
+  {
+    "key": "2classi_t0_t2_gemma4_on",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "cbb96bfd0e8334c782582d487e945981abaee44514aee88775506d3c486109b9",
+    "payload_sha": "388c9f3bc5acb21676fc5f38f8968215af7aacfafc712d09258727e0af228359"
+  },
+  {
+    "key": "2classi_t0_t2_qwen35_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "cbb96bfd0e8334c782582d487e945981abaee44514aee88775506d3c486109b9",
+    "payload_sha": "ac21d2a6212164077775ef82ec59cb23b3cc19f894baf7a5243f07d1ca04dceb"
+  },
+  {
+    "key": "2classi_t0_t1_gptoss20b_low",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "55405de15608c0fa6d948229952b911d931d4a200c40c0fbbc6c3e63ed407002",
+    "payload_sha": "064ee4571f0fdce073792207aa1d5337fcbd0d11afa6e9d98bee34726eb284af"
+  },
+  {
+    "key": "2classi_t0_t2_qwen9_off",
+    "source": "T0 original source hash matched execution manifest; original request builder, mocked HTTP",
+    "system_sha": "cbb96bfd0e8334c782582d487e945981abaee44514aee88775506d3c486109b9",
+    "payload_sha": "5e69f0b2118e283f266a61b6e914d0867ea63963ae99e50c763df927e33cc3cd"
+  }
+]

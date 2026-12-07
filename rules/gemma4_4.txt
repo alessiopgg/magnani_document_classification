@@ -1,0 +1,9 @@
+La classificazione come Fattura è determinata dalla presenza di un layout tabellare con colonne numeriche allineate a destra, unitamente alla presenza esplicita dei termini 'Sconto' o 'Provvigione'.
+
+Il documento è un Fascicolo Cause se il testo contiene termini specificamente processuali quali 'udienza', 'causa', 'notule' o 'comparsa'.
+
+La categoria Fascicolo Immobili è identificata dalla menzione di termini tecnici di gestione fondiaria quali 'ipoteche', 'catasto' o 'registri immobiliari', oppure quando il documento è strutturato come un elenco di beni configurato come inventario di possesso.
+
+La classificazione come Lettera è ipotizzabile se il documento segue una struttura epistolare con saluto, corpo e chiusura, a condizione che non contenga termini tecnici legali o immobiliari. Questa regola presenta un'affidabilità condizionale e un potenziale conflitto con la categoria Fascicolo Immobili.
+
+La provenienza dei fascicoli può non essere deducibile dalla pagina analizzata.

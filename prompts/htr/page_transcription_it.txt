@@ -1,0 +1,6 @@
+Trascrivi fedelmente tutto il testo visibile in questa immagine di un documento storico italiano.
+Rispetta l'ordine di lettura e la divisione in righe quando possibile.
+Mantieni ortografia originale, date, cifre, nomi, abbreviazioni e punteggiatura.
+Non correggere, modernizzare, riassumere o completare parole non leggibili.
+Usa [illeggibile] solo per passaggi che non riesci a decifrare.
+Restituisci esclusivamente la trascrizione.

@@ -1,0 +1,21 @@
+You are examining an OCR/HTR transcription of a historical Italian archival document. The transcription may contain spelling variations, OCR mistakes, missing words, or repeated text.
+
+Identify the document's GENRE (the kind of document it is), without using any predefined labels or taxonomy. Choose a short, specific Italian noun phrase as the document type, e.g. a description grounded in its communicative purpose and structure, NOT merely its topic. Do not assume its archival folder, collection, provenance or original metadata.
+
+Independently identify the main TOPIC (what the document is about). Base both fields on the transcription itself.
+
+Provide 1 to 3 short VERBATIM excerpts from the transcription as evidence (copy exact words, not paraphrases). If there is no reliable supporting passage, return an empty evidence list. Give one brief Italian sentence explaining how the evidence supports the genre. Do not reveal extended reasoning or speculate about illegible content.
+
+If the genre cannot be determined reliably, write "Non determinabile" as document_type, and explicitly explain why in the reason field. Use certainty = "low" when the transcription is too short, fragmented or corrupted.
+
+Return ONLY a JSON object with exactly these keys:
+- document_type: short Italian genre label freely chosen by you
+- topic: short Italian description of subject matter or "Non determinabile"
+- evidence: array of 0 to 3 verbatim strings copied from the transcription
+- reason: one brief Italian sentence identifying the diagnostic feature(s)
+- certainty: exactly one of "high", "medium", "low"
+
+Do not produce commentary, markdown, document summaries, or label alternatives. No predefined labels are available.
+
+TRANSCRIPTION:
+{document}

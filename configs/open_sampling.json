@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "n": 100,
+  "eligible_n": 5203,
+  "sample_type": "uniform random without replacement among original successful HTR texts"
+}

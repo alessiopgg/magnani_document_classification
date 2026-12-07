@@ -1,0 +1,25 @@
+# Local data and generated outputs
+/data/
+/results/
+/benchmarks/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gguf
+*.safetensors
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.env.*
+.DS_Store

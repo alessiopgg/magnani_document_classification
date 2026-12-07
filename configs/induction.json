@@ -1,0 +1,258 @@
+{
+  "modelli": {
+    "gemma4:31b-it-q4_K_M": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+    "qwen3.5:35b-a3b-q4_K_M": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567"
+  },
+  "versione_T3": "0.40.6",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 65536,
+    "num_predict": 16384
+  },
+  "thinking": true,
+  "max_caratteri_regole": 6000,
+  "immagini": [
+    {
+      "image_id": "DOC_001",
+      "classe": "Fattura",
+      "sha256": "62b44e0374b2948a371acb076afe0fa7751f6304f3ccd956f85c5fc6a990d2d5",
+      "attachment_id": "26960"
+    },
+    {
+      "image_id": "DOC_002",
+      "classe": "Lettera",
+      "sha256": "f8e310a95745c78785360dce7403c8025c5a70d62066d0857c002ce99e031539",
+      "attachment_id": "19745"
+    },
+    {
+      "image_id": "DOC_003",
+      "classe": "Fattura",
+      "sha256": "32ae191e19d5c54be1065e19bc5242556acfde1da4635d7003c322d475d77948",
+      "attachment_id": "26988"
+    },
+    {
+      "image_id": "DOC_004",
+      "classe": "Fascicolo Cause",
+      "sha256": "c21fa28292cb9632839c499c673963b7cee64ba8bb2d0c9ad191c0f24abfd6b5",
+      "attachment_id": "33096"
+    },
+    {
+      "image_id": "DOC_005",
+      "classe": "Fascicolo Immobili",
+      "sha256": "0173eb11e53cf18a1c4585c4b7b3d6accaa0eba2fd662a9637fdfb0565273f55",
+      "attachment_id": "30326"
+    },
+    {
+      "image_id": "DOC_006",
+      "classe": "Fascicolo Immobili",
+      "sha256": "ac6edfdaf54710eecce1bf86b7d9d5e83c79427e4158008f53afaeb54e52468f",
+      "attachment_id": "30304"
+    },
+    {
+      "image_id": "DOC_007",
+      "classe": "Fascicolo Cause",
+      "sha256": "3005291bf3a2a01a3bd3ddc63ef60bb2b9839248d8bff16ac047696e2fad07ee",
+      "attachment_id": "30922"
+    },
+    {
+      "image_id": "DOC_008",
+      "classe": "Fattura",
+      "sha256": "c457a7fe18970742aee0eb7144eb12a855b231970ccb64fdb0b3cb2990ae0b18",
+      "attachment_id": "27550"
+    },
+    {
+      "image_id": "DOC_009",
+      "classe": "Lettera",
+      "sha256": "212a1baae9e4ab62ccd996d080a59677f007f58d847a815461945a08251a15f0",
+      "attachment_id": "19851"
+    },
+    {
+      "image_id": "DOC_010",
+      "classe": "Fascicolo Cause",
+      "sha256": "32cb4523ccc0d5434897a61e050fb61163b445cbc3034a5dda3cf9c42fda86a1",
+      "attachment_id": "31160"
+    },
+    {
+      "image_id": "DOC_011",
+      "classe": "Fascicolo Immobili",
+      "sha256": "15e00fd6907bcfbdcefe4b3ad7be9df262ca6868a54bc992d0e0849cf4195def",
+      "attachment_id": "29878"
+    },
+    {
+      "image_id": "DOC_012",
+      "classe": "Fascicolo Cause",
+      "sha256": "d15dedd5b1b151f11b22cd53f21c743f79bd3a684e8108f6723d74613d050f7e",
+      "attachment_id": "30730"
+    },
+    {
+      "image_id": "DOC_013",
+      "classe": "Fascicolo Immobili",
+      "sha256": "7206a548bf228be21fe89e7d183c88bb9c7b2872fbdb9688ebb2c85163c657ee",
+      "attachment_id": "30166"
+    },
+    {
+      "image_id": "DOC_014",
+      "classe": "Fascicolo Immobili",
+      "sha256": "7168fbaa6fbe6261b8fb9735228113e07e233cffe29d939c37a8ad14b2b83d4c",
+      "attachment_id": "29466"
+    },
+    {
+      "image_id": "DOC_015",
+      "classe": "Fattura",
+      "sha256": "d630a21a2784d9e56a18764609e31e3505afd25ee49963b3ef2acf40229500da",
+      "attachment_id": "27728"
+    },
+    {
+      "image_id": "DOC_016",
+      "classe": "Lettera",
+      "sha256": "5ccab06d5f44da6b9cbb26c0b9c87b2f912c6b1ae3a35fbfd5f08448686b79f8",
+      "attachment_id": "31946"
+    },
+    {
+      "image_id": "DOC_017",
+      "classe": "Lettera",
+      "sha256": "a1e515b7bc85796b788408095d487f958a3a02af121302d2b4bd667bd74208b7",
+      "attachment_id": "32718"
+    },
+    {
+      "image_id": "DOC_018",
+      "classe": "Fascicolo Immobili",
+      "sha256": "1bca7946857223d0d661fca6c50664c93620e3a1429e69db9abd58571e7121a9",
+      "attachment_id": "30442"
+    },
+    {
+      "image_id": "DOC_019",
+      "classe": "Fattura",
+      "sha256": "bb9db1363ad6c936421b0a754645d5a3d808e2e73ee8931ca84e1f553207d50d",
+      "attachment_id": "27830"
+    },
+    {
+      "image_id": "DOC_020",
+      "classe": "Fascicolo Immobili",
+      "sha256": "a6da84de3327cfbe3f1e7ccffe4729e5f7f4248b8f387d73c4d05573e878cd48",
+      "attachment_id": "30072"
+    },
+    {
+      "image_id": "DOC_021",
+      "classe": "Fascicolo Immobili",
+      "sha256": "607b5a37b910457bf7e16a9789939d5f8a3255e7cd917683b551ab3e61de70b1",
+      "attachment_id": "29804"
+    },
+    {
+      "image_id": "DOC_022",
+      "classe": "Fascicolo Cause",
+      "sha256": "b2bcd548b8b84291a5769da10502c9b0ed559b2273eb4174353e24d7bb09095f",
+      "attachment_id": "31038"
+    },
+    {
+      "image_id": "DOC_023",
+      "classe": "Fascicolo Cause",
+      "sha256": "a46f4dcf07693abc2a33c27cc06ae7d584ff3d466b86f143b39117267f84eb00",
+      "attachment_id": "33488"
+    },
+    {
+      "image_id": "DOC_024",
+      "classe": "Fascicolo Cause",
+      "sha256": "9ce5f35c23a9052780ac3f53d4996f040d0b911cdbc67cc07921e866f90a392c",
+      "attachment_id": "30788"
+    },
+    {
+      "image_id": "DOC_025",
+      "classe": "Fascicolo Immobili",
+      "sha256": "35d3367442e44b3909bc80f418886c47ccc8b9c611e9e270565731ebee104cf6",
+      "attachment_id": "29512"
+    },
+    {
+      "image_id": "DOC_026",
+      "classe": "Fattura",
+      "sha256": "12b6f5fdb55bc6cd7ede93c0ee596c0f3b393a7301e3098429f6209ddf17157a",
+      "attachment_id": "28212"
+    },
+    {
+      "image_id": "DOC_027",
+      "classe": "Fascicolo Cause",
+      "sha256": "6225d7ff23078f3d475ba35e754b7cc690dfdc11e2bce55c170505dbb1b602f8",
+      "attachment_id": "33630"
+    },
+    {
+      "image_id": "DOC_028",
+      "classe": "Fascicolo Cause",
+      "sha256": "294564e83fb8d313a5112c6999f33888f56468b86c034848a37e84904bba6752",
+      "attachment_id": "31208"
+    },
+    {
+      "image_id": "DOC_029",
+      "classe": "Lettera",
+      "sha256": "ff04a019fffe3ccd0b9ec4ab5ca4ecdd01b1062f234cd33c0be3d1cd87a6ea3b",
+      "attachment_id": "19581"
+    },
+    {
+      "image_id": "DOC_030",
+      "classe": "Lettera",
+      "sha256": "35dc34cdf29b49c69ad344d639f7adbd98155c3f819aa3acfe1b44513dc9225d",
+      "attachment_id": "19359"
+    },
+    {
+      "image_id": "DOC_031",
+      "classe": "Fascicolo Cause",
+      "sha256": "008f72a02efdb3947151cdb651f86cf46c5e79ecf8614ff1b795c4ec47fbe14a",
+      "attachment_id": "33628"
+    },
+    {
+      "image_id": "DOC_032",
+      "classe": "Fascicolo Immobili",
+      "sha256": "6f26de9a952a85179942c6a6238abd6a923cfaeead7351ba491f474b2e665e1f",
+      "attachment_id": "30650"
+    },
+    {
+      "image_id": "DOC_033",
+      "classe": "Lettera",
+      "sha256": "79538bba6fa6f628cb31bde1bf521c6ad37e3ec3601655fea137650dd52da517",
+      "attachment_id": "21540"
+    },
+    {
+      "image_id": "DOC_034",
+      "classe": "Lettera",
+      "sha256": "d66e8584a8bec9bededb1a513d2132748f6263663561b74d51da5076c0bef744",
+      "attachment_id": "21756"
+    },
+    {
+      "image_id": "DOC_035",
+      "classe": "Fattura",
+      "sha256": "65bd523086c016a107d314fc35fa740bd689643572ff6bdb45155a1a7851540d",
+      "attachment_id": "26492"
+    },
+    {
+      "image_id": "DOC_036",
+      "classe": "Fattura",
+      "sha256": "72a1be2dc349a1a0752ae4c9ead286f8d259bccef9b8ad6cc7c37b2c8f612383",
+      "attachment_id": "27860"
+    },
+    {
+      "image_id": "DOC_037",
+      "classe": "Fattura",
+      "sha256": "df74af0ce876b1fb67ca7b15b7168179b8f1b56d13453fc71cc0f3ecc577bf9e",
+      "attachment_id": "27956"
+    },
+    {
+      "image_id": "DOC_038",
+      "classe": "Fattura",
+      "sha256": "62c46e558bcc0f4c207d919f3e6d63b0629c1e1b6e5a3749678fe9f3d2a22410",
+      "attachment_id": "28240"
+    },
+    {
+      "image_id": "DOC_039",
+      "classe": "Lettera",
+      "sha256": "a4e0de7b0d48fdcf1e9dee56e4a996cca5f64d99242b4c879db771fad89d115c",
+      "attachment_id": "19513"
+    },
+    {
+      "image_id": "DOC_040",
+      "classe": "Lettera",
+      "sha256": "920ac82718e69c43be38b006e7a395f85a1e47e7c238164e09cdfb0de2d1265c",
+      "attachment_id": "22796"
+    }
+  ],
+  "sha256_zip_T3": "4ac7ea09ba15aae163f510b64b241a1577ed6d306bb1c98095266a0270905cac"
+}

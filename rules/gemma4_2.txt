@@ -1,0 +1,5 @@
+Per la classificazione come Fattura, si consideri la presenza di un layout tabellare o a colonne in cui i valori numerici sono allineati sistematicamente lungo il margine destro in corrispondenza delle descrizioni di merci o servizi; tale caratteristica è da considerarsi un indizio debole poiché può manifestarsi anche in altre classi. È invece indicativa la presenza di termini tecnici contabili quali 'Sconto' o 'Provvigione' associati a calcoli aritmetici di sottrazione o percentuali. L'organizzazione della pagina in blocchi orizzontali ripetitivi contenenti sequenzialmente soggetto o località, data, descrizione di beni e valore monetario è un elemento di incertezza, in quanto presenta conflitti con la classe Lettera.
+
+Per la classificazione come Lettera, si consideri la struttura di intestazione con luogo e data allineati a destra e il nome del destinatario posizionato a sinistra o al centro, seguita da un corpo di testo discorsivo. È inoltre determinante l'uso di formule di saluto o di verbi di azione comunicativa legati allo scambio di corrispondenza.
+
+La provenienza dei fascicoli può non essere deducibile dalla pagina analizzata.

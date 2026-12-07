@@ -1,0 +1,236 @@
+{
+  "qwen35_moe_ctx32k_out8k": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 8192
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "qwen35_moe_recovery_errors": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.2,
+      "seed": 43,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "qwen35_moe_temp03": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.3,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "qwen35_moe_en_v2": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "gemma4": {
+    "model": "gemma4:31b-it-q4_K_M",
+    "model_info": {
+      "name": "gemma4:31b-it-q4_K_M",
+      "digest": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+      "family": "gemma4",
+      "parameter_size": "30.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "bb27bad5b2f71ce575623bbfcd0e496c4185ad8167697be7764a09c991ebda55",
+    "prompt_file": "prompts/htr/page_transcription_it.txt"
+  },
+  "qwen35_moe_recovery_temp05": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.5,
+      "seed": 123,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "qwen35_moe_recupero35": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "qwen35_moe_ctx16k_temp0": {
+    "model": "qwen3.5:35b-a3b-q4_K_M",
+    "model_info": {
+      "name": "qwen3.5:35b-a3b-q4_K_M",
+      "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+      "family": "qwen35moe",
+      "parameter_size": "34.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 16384,
+      "num_predict": 4096
+    },
+    "think": false,
+    "prompt_sha256": "368480d536f6307d2259201e1a90b34e8440d2bfe63a374a1c07dc40213d6ef6",
+    "prompt_file": "prompts/htr/page_transcription_en_v2.txt"
+  },
+  "lam_gemma4_smoke": {
+    "model": "gemma4:31b-it-q4_K_M",
+    "model_info": {
+      "name": "gemma4:31b-it-q4_K_M",
+      "digest": "17ba34c06c801ba22f6047bab21ced9429c6d43e0e42ecf339b0f3e5a61e8d97",
+      "family": "gemma4",
+      "parameter_size": "30.7B",
+      "quantization_level": "Q4_K_M",
+      "capabilities": [
+        "completion",
+        "vision",
+        "tools",
+        "thinking"
+      ]
+    },
+    "ollama_version": "0.40.6",
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "think": false,
+    "prompt_sha256": "a25de599ec02bd9a6ca49c1281795a003e3367337e2c8a3bbbf2d3456fe84d6d",
+    "prompt_file": "prompts/htr/line_transcription_it.txt"
+  }
+}

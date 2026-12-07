@@ -1,0 +1,5 @@
+# Core classification and evaluation: Python standard library only.
+# Auxiliary induction and public HTR datasets:
+Pillow>=10
+kagglehub>=0.3
+msgpack>=1.0

@@ -1,0 +1,10 @@
+Transcribe all readable text in this image of a historical archival document. The text is mainly Italian and may be handwritten, printed, or both.
+
+- Include all visible text: headings, addresses, body text, marginal notes, printed labels, amounts, and signatures when legible.
+- Preserve the original spelling, capitalization, accents, abbreviations, names, dates, numbers, currency amounts, and punctuation exactly as written.
+- Follow the natural reading order. Preserve line breaks and paragraphs where discernible. For tables, transcribe row by row while keeping related values together.
+- Use context to help decipher visible characters, but never invent, complete, correct, modernize, translate, or summarize the text.
+- Use [illeggibile] only for genuinely unreadable portions, preserving any readable surrounding text.
+- Do not omit or repeat readable passages. Do not add explanations, interpretations, headings, or Markdown formatting.
+
+Output only the transcription, in the original language of the document.
