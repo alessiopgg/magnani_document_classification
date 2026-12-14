@@ -265,6 +265,5 @@ src/
 configs/                    # Manifest, selezioni e digest dei modelli
 prompts/                    # Prompt originali di classificazione e induzione
 rules/                      # Sei librerie originali
-tests/                     # Test di regressione offline
-docs/                      # Note dettagliate sulla riproducibilità
+
 ```
