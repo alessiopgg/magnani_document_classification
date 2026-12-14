@@ -27,6 +27,67 @@ Il T2 non utilizza un prompt neutro: le istruzioni originali contengono già cri
 | T0 (immagine) / T2 | 3.743 | 1.891 |
 | T3–T5 | 3.711 | 1.875 |
 
+## Architettura del codice
+
+Il progetto è strutturato in moduli dedicati alla preparazione dei dati, alla trascrizione HTR, alla classificazione documentale, all'induzione delle regole e alla valutazione. Tutti gli esperimenti utilizzano modelli preaddestrati tramite Ollama, senza fine-tuning.
+
+### Moduli principali
+
+| File | Funzionalità |
+| --- | --- |
+| [`europeana.py`](src/europeana.py) | Estrazione e normalizzazione dei metadati Europeana. |
+| [`prepare_dataset.py`](src/prepare_dataset.py) | Preparazione del dataset deduplicato e dei campioni sperimentali. |
+| [`transcribe.py`](src/transcribe.py) | Trascrizione automatica HTR delle scansioni. |
+| [`prepare_htr_benchmarks.py`](src/prepare_htr_benchmarks.py) | Preparazione dei benchmark LAM e Leopardi. |
+| [`evaluate_htr.py`](src/evaluate_htr.py) | Calcolo di CER, WER e Word F1. |
+| [`open_text.py`](src/open_text.py), [`open_image.py`](src/open_image.py) | Classificazione esplorativa open-label. |
+| [`common.py`](src/common.py) | Selezione dei target, verifica SHA-256, caricamento delle immagini e comunicazione HTTP. |
+| [`classify.py`](src/classify.py) | Runner unificato degli esperimenti T0–T5. |
+| [`induce_rules.py`](src/induce_rules.py) | Induzione, verifica e raffinamento delle regole discriminative. |
+| [`evaluate.py`](src/evaluate.py) | Calcolo delle metriche e confronto degli esperimenti. |
+
+### Flusso di classificazione
+
+```mermaid
+flowchart LR
+    A["Dataset e configurazioni"] --> B["Selezione target"]
+    B --> C["Prompt + few-shot + regole"]
+    C --> D["Inferenza Ollama"]
+    D --> E["Validazione JSON"]
+    E --> F["Predizioni CSV"]
+    F --> G["Valutazione"]
+```
+
+Il modulo `classify.py` gestisce l'intero processo attraverso le funzioni `run()` (orchestrazione), `template()` (costruzione del prompt), `payload()` (preparazione dell'input) e `parse_response()` (validazione dell'output).
+
+### Implementazione degli esperimenti
+
+| Test | Input | Few-shot | Regole |
+| --- | --- | --- | --- |
+| T0 | HTR / Immagine | — | — |
+| T1 | HTR | Testuali nel system prompt | — |
+| T2 | Immagine | Visivi, coppie user/assistant | — |
+| T3 | Immagine | Visivi | Indotte da GPT |
+| T4 | Immagine | Visivi | Autoindotte dal classificatore |
+| T5 | Immagine | Visivi | Trasferite da Qwen a Gemma |
+
+Gli esperimenti condividono lo stesso runner, modificando la configurazione, il prompt e l'eventuale libreria di regole.
+
+### Induzione delle regole
+
+`induce_rules.py` automatizza il seguente processo:
+
+**Osservazione cieca → Analisi comparativa → Ipotesi → Verifica → Raffinamento → Seconda verifica → Sintesi delle regole.**
+
+La funzione `run_model()` coordina l'induzione, `task()` gestisce i problemi binario e multiclasse, mentre `audit_rules()` identifica supporti e controesempi confrontando i riscontri del modello con le etichette archivistiche.
+
+### Configurazioni e risorse
+
+- [`configs/`](configs/): dataset congelato, parametri sperimentali e selezione dei campioni.
+- [`prompts/`](prompts/): prompt di trascrizione, classificazione e induzione.
+- [`rules/`](rules/): librerie discriminative generate da GPT, Gemma e Qwen.
+- [`tests/`](tests/): controlli automatici del protocollo.
+- [`docs/`](docs/): documentazione sulla riproducibilità.
 
 ## 1. Installazione
 
