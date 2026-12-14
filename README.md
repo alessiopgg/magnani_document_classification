@@ -86,8 +86,6 @@ La funzione `run_model()` coordina l'induzione, `task()` gestisce i problemi bin
 - [`configs/`](configs/): dataset congelato, parametri sperimentali e selezione dei campioni.
 - [`prompts/`](prompts/): prompt di trascrizione, classificazione e induzione.
 - [`rules/`](rules/): librerie discriminative generate da GPT, Gemma e Qwen.
-- [`tests/`](tests/): controlli automatici del protocollo.
-- [`docs/`](docs/): documentazione sulla riproducibilità.
 
 ## 1. Installazione
 
